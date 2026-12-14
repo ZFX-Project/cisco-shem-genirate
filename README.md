@@ -32,8 +32,8 @@
 
 ### Шаг 1. Клонируйте репозиторий и установите Python-зависимости
 ```bash
-git clone https://github.com/<your-username>/cisco-shem-v2.git
-cd cisco-shem-v2
+git clone https://github.com/ZFX-Project/cisco-shem-genirate.git
+cd cisco-shem-genirate
 pip install -r requirements.txt
 ```
 
