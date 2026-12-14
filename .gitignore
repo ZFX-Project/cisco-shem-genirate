@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.env
+.env
+out/
+*_screenshots/
+*.pkt
+!assets/donor.pkt
+*.docx
+!assets/ramka.docx
+*.pdf
